@@ -1,0 +1,80 @@
+# === Python ===
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.log
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+backend/src/Final Backend/venv/
+
+# ML Models / Cache
+model_cache/
+models/
+*.safetensors
+*.bin
+*.pt
+*.pth
+backend/src/Final Backend/model_cache/
+
+# pipenv
+Pipfile.lock
+
+# pytest
+.cache/
+.pytest_cache/
+
+# mypy
+.mypy_cache/
+
+# VSCode
+.vscode/
+
+# === Node.js / React / Frontend ===
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+yarn.lock
+.pnp/
+.pnp.js
+
+# Build output
+build/
+dist/
+.next/
+out/
+
+# === Mac / Windows system files ===
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# === IDEs ===
+.idea/
+*.iml
+
+# === dotenv / env files (keep secrets out of git) ===
+.env
+.env.* 
+*.env
+
+# === Optional ===
+*.bak
+*.swp
+*.swo
+*.dll
+*.lib
+*.sqlite3

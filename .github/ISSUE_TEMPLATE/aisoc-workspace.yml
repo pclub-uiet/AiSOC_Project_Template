@@ -10,7 +10,7 @@ body:
     attributes:
       label: 🧠 Project Title
       description: Briefly describe the title of your project
-      placeholder: e.g. AI-powered Slack FAQ Bot
+      placeholder: RAG-based chatbot for Panjab University admission queries
     validations:
       required: true
 
@@ -20,9 +20,11 @@ body:
       label: 👥 Team Details
       description: Provide the team name, member names, and email addresses
       placeholder: |
-        - Team Name: The Innovators
-        - Member 1: Alice Smith (alice@email.com)
-        - Member 2: Bob Johnson (bob@email.com)
+        - Team Name: BotSquad
+        - Member 1: Nishika Rawat – [nishikapnp2004@gmail.com]
+        -Member 2: Nikhil Kaundal – [nikhilkaundal1257@gmail.com]
+        -Member 3: Rhythm Pandey – [rhythmjk30@gmail.com]
+        -Member 4: Manthan Dhiman – [dhimaan0011@gmail.com] 
     validations:
       required: true
 
@@ -31,7 +33,7 @@ body:
     attributes:
       label: 🧩 Problem Statement
       description: Briefly describe the problem your project aims to solve
-      placeholder: Describe the issue or opportunity you're addressing.
+      placeholder: The Panjab University (PU) website has a lot of admission-related information, but it is spread across many different pages and is not easy to find. New or interested students often get confused while searching for details like course options, eligibility, last dates, fees, or how to apply. Right now, there is no system or assistant that can help students quickly get clear and accurate answers to their questions. To solve this, we are building a smart AI chatbot that will use the RAG (Retrieval-Augmented Generation) method. This chatbot will understand the user’s questions and give answers based on real data from the PU website. It will help save time, reduce confusion, and make the admission process easier for both students and the university staff.
     validations:
       required: true
 
@@ -62,10 +64,12 @@ body:
       label: 📅 Timeline & Milestones
       description: Provide a timeline with measurable milestones (e.g. weekly)
       placeholder: |
-        - Week 1–2: Requirement gathering and architecture design
-        - Week 3–4: Initial development and testing
-        - Week 5–6: Feature finalization and integration
-        - Week 7–8: Final testing and documentation
+       -Week 1:	Finalize target URLs and initiate scraping via Playwright
+       -Week 2:	Complete PDF scraping and store all data in .csv files
+       -Week 3:	Clean and chunk data, create embeddings, and index with FAISS
+       -Week 4:	Integrate with LLM via LlamaIndex and test chatbot functionality
+       -Week 5:	Design UI, finalize chatbot, deploy, and prepare documentation
+
     validations:
       required: true
 
